@@ -1,0 +1,22 @@
+# Datos (muy pesados para GitHub)
+datos_10M.txt
+*.txt.bak
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.ipch
+*.VC.db
+*.VC.opendb
+
+# Compilados
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.out
